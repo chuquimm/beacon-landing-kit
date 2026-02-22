@@ -1,0 +1,44 @@
+:root {
+  /* =========================================
+     SEMANTICS (The Design Intent)
+     This is what you change between projects!
+     ========================================= */
+
+  /* Theme: Default / Light Mode */
+  --bg-page: var(--slate-50);
+  --bg-surface: #ffffff;
+  
+  --text-main: var(--slate-900);
+  --text-muted: var(--slate-500);
+  --text-inverse: #ffffff;
+
+  --border-subtle: var(--slate-200);
+  --border-focus: var(--blue-500);
+
+  /* Actions (Buttons, Links) */
+  --action-primary-bg: var(--slate-900);
+  --action-primary-text: var(--slate-50);
+  --action-primary-hover: var(--slate-700);
+
+  --action-secondary-bg: transparent;
+  --action-secondary-text: var(--slate-900);
+  --action-secondary-border: var(--slate-300);
+}
+
+/* Dark Mode Override (Native Support) */
+[data-theme="dark"] {
+  --bg-page: var(--slate-900);
+  --bg-surface: var(--slate-800);
+
+  --text-main: var(--slate-50);
+  --text-muted: var(--slate-400);
+
+  --border-subtle: var(--slate-700);
+
+  --action-primary-bg: var(--slate-50);
+  --action-primary-text: var(--slate-900);
+  --action-primary-hover: var(--slate-200);
+  
+  --action-secondary-text: var(--slate-50);
+  --action-secondary-border: var(--slate-600);
+}

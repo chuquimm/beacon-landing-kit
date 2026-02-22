@@ -1,0 +1,40 @@
+/* Scoped Styles for Button (BEM) */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--font-base);
+  font-weight: 500;
+  border-radius: var(--space-1);
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+}
+
+/* Variant: Primary */
+.btn--primary {
+  background-color: var(--action-primary-bg);
+  color: var(--action-primary-text);
+}
+
+.btn--primary:hover {
+  background-color: var(--action-primary-hover);
+  transform: translateY(-1px);
+}
+
+/* Variant: Secondary (Outline) */
+.btn--secondary {
+  background-color: transparent;
+  color: var(--action-secondary-text);
+  border-color: var(--action-secondary-border);
+}
+
+.btn--secondary:hover {
+  border-color: var(--action-primary-bg); /* Subtle interaction */
+}
+
+/* Size: Large */
+.btn--lg {
+  padding: var(--space-3) var(--space-6);
+  font-size: var(--font-lg);
+}
