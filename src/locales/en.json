@@ -1,0 +1,11 @@
+{
+  "hero": {
+    "title": "Deploy your presence in minutes.",
+    "subtitle": "The definitive high-performance boilerplate for modern landing pages.",
+    "cta_primary": "Get Started",
+    "cta_secondary": "View on GitHub"
+  },
+  "theme": {
+    "toggle_label": "Switch Theme"
+  }
+}

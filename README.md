@@ -86,6 +86,27 @@ Beacon is designed for two distinct phases of development. You don't need to rew
 
 ---
 
+## 🌍 Native i18n System
+
+We built a custom, lightweight (1KB) internationalization engine optimized for speed and SEO.
+
+**Key Features:**
+*   **Zero Dependencies:** No heavy libraries like `i18next`. Pure Vanilla JS.
+*   **Lazy Loading:** Only downloads the necessary language JSON (`es.json`, `en.json`).
+*   **SEO Friendly:** Initial HTML render contains fallback content (English) for crawlers.
+*   **Smart Detection:** URL (`?lang=es`) > LocalStorage > Browser > Default.
+
+**Adding a New Language:**
+1.  Create `src/locales/fr.json`.
+2.  Add `'fr'` to `SUPPORTED_LOCALES` in `src/utils/i18n.js`.
+3.  Use `data-i18n` in your HTML:
+
+```html
+<h1 data-i18n="hero.title">Default English Title</h1>
+```
+
+---
+
 ## 🧩 Components & Interactivity
 
 We ditch complex state management for the robust **Event Delegation Pattern**.

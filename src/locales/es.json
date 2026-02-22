@@ -1,0 +1,11 @@
+{
+  "hero": {
+    "title": "Despliega tu presencia en minutos.",
+    "subtitle": "La plantilla definitiva de alto rendimiento para landing pages modernas.",
+    "cta_primary": "Empezar",
+    "cta_secondary": "Ver en GitHub"
+  },
+  "theme": {
+    "toggle_label": "Cambiar Tema"
+  }
+}

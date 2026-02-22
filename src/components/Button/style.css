@@ -29,9 +29,14 @@
   border-color: var(--action-secondary-border);
 }
 
-.btn--secondary:hover {
+.btn--secondary:hover,
+.btn--secondary.is-active {
   border-color: var(--action-primary-bg); /* Subtle interaction */
+  color: var(--action-primary-bg);
+  background-color: var(--bg-surface-alt); /* Light background for active state */
+  font-weight: 700; /* Bold to indicate selection */
 }
+
 
 /* Size: Large */
 .btn--lg {
