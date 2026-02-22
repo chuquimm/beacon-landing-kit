@@ -56,9 +56,7 @@ const HeroSection = () => {
           letter-spacing: -0.02em;
           line-height: 1.2;
         ">
-          <span data-i18n="hero.title">Landing Page Architecture</span>
-          <br/>
-          <span style="color: var(--slate-400)">2026 Edition</span>
+          <span data-i18n="hero.title">Beacon Landing Kit</span>
         </h1>
         
         <p 
@@ -66,12 +64,12 @@ const HeroSection = () => {
           style="
             font-size: var(--font-lg); 
             color: var(--text-muted);
-            max-width: 500px; /* Reduced for better reading line length */
+            max-width: 500px; 
             margin-bottom: var(--space-8);
             line-height: 1.6;
           "
         >
-          The definitive high-performance boilerplate for modern landing pages.
+          Deploy your presence in minutes
         </p>
 
         <!-- Primary Actions Row -->
