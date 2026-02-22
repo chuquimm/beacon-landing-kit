@@ -1,0 +1,24 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Structure (The Tower) - Slate 700 -->
+  <path 
+    d="M24 58H40L36 24H28L24 58Z" 
+    stroke="#334155"
+    fill="none"
+    stroke-width="2" 
+    stroke-linejoin="round"
+  />
+  <rect 
+    x="22" y="14" width="20" height="10" rx="2" 
+    fill="#334155"
+  />
+  
+  <!-- Accent (The Light) - Indigo 500 -->
+  <circle 
+    cx="32" cy="19" r="4" 
+    fill="#6366f1"
+  />
+  <path d="M18 19L4 12" stroke="#6366f1" stroke-width="3" stroke-linecap="round"/>
+  <path d="M18 19L4 26" stroke="#6366f1" stroke-width="3" stroke-linecap="round"/>
+  <path d="M46 19L60 12" stroke="#6366f1" stroke-width="3" stroke-linecap="round"/>
+  <path d="M46 19L60 26" stroke="#6366f1" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,9 +1,11 @@
 import './styles/main.css';
 import { Button } from './components/Button';
+import { Logo } from './components/Logo';
 import { i18n } from './utils/i18n';
 
 // 1. Initialize i18n Engine (Wait for lang detection)
 await i18n.init();
+
 
 // Helper: Update Active Button State
 const updateLanguageUI = () => {
@@ -43,6 +45,10 @@ const HeroSection = () => {
       <!-- Main Content (Perfectly Centered) -->
       <div style="max-width: 800px; width: 100%; display: flex; flex-direction: column; align-items: center;">
         
+        <div style="margin-bottom: var(--space-6);">
+          ${Logo({ size: 80 })}
+        </div>
+
         <h1 style="
           font-size: var(--font-3xl); 
           margin-bottom: var(--space-4);

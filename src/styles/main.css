@@ -25,3 +25,22 @@ a {
   color: inherit;
   text-decoration: none;
 }
+
+/* Logo Styles (SVG) */
+.beacon-logo-svg {
+  display: block;
+  margin: 0 auto;
+}
+
+.beacon-logo-svg .logo-base {
+  fill: var(--text-main);
+  stroke: var(--text-main);
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
+.beacon-logo-svg .logo-accent {
+  fill: var(--action-primary-bg);
+  stroke: var(--action-primary-bg);
+  transition: all 0.3s ease;
+}

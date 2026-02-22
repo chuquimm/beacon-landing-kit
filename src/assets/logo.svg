@@ -1,0 +1,23 @@
+<svg width="100%" height="100%" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="beacon-logo-svg">
+  <!-- Structure (The Tower) -->
+  <path 
+    class="logo-base"
+    d="M24 58H40L36 24H28L24 58Z" 
+    stroke-width="2" 
+    stroke-linejoin="round"
+  />
+  <rect 
+    class="logo-base"
+    x="22" y="14" width="20" height="10" rx="2" 
+  />
+  
+  <!-- Accent (The Light) -->
+  <circle 
+    class="logo-accent"
+    cx="32" cy="19" r="4" 
+  />
+  <path class="logo-accent" d="M18 19L4 12" stroke-width="3" stroke-linecap="round"/>
+  <path class="logo-accent" d="M18 19L4 26" stroke-width="3" stroke-linecap="round"/>
+  <path class="logo-accent" d="M46 19L60 12" stroke-width="3" stroke-linecap="round"/>
+  <path class="logo-accent" d="M46 19L60 26" stroke-width="3" stroke-linecap="round"/>
+</svg>
